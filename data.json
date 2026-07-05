@@ -1,0 +1,6 @@
+[
+  { "id": 1, "name": "Alice", "course": "Python", "marks": 92 },
+  { "id": 2, "name": "Bob", "course": "Flask", "marks": 85 },
+  { "id": 3, "name": "Charlie", "course": "MongoDB", "marks": 78 },
+  { "id": 4, "name": "Diana", "course": "JavaScript", "marks": 90 }
+]
